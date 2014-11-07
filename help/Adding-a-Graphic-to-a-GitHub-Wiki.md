@@ -39,8 +39,8 @@ Issues let you drag and drop images in; but wikis don't.  That said; GitHub Wiki
 		git push origin master
 # Referencing the image in markdown
 
- 8) Now reference the image in the document.  For example in the sample project it is referenced in markdown this way:
+ 8. Now reference the image in the document.  For example in the sample project it is referenced in markdown this way:
  
 		![Exchange Rate Application Architecture](images/exchange-rate-arch-1.png)
  
-The "!" says make an image reference in markdown. The expression between the `[]`is the alternate text if the image cannot download.   The url relative to the wiki of the image is in ().  In this case, I put exchange-rate-arch-1.png in the images directory.   Put whatever the name of your image file is there instead.
+The "!" says make an image reference in markdown. The expression between the `[]`is the alternate text if the image cannot download.   The url relative to the wiki of the image is in ().  
