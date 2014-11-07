@@ -11,6 +11,7 @@ Step 2:  make sure you have cloned your wiki locally.  To do this, find the gith
 3.	Open a a github posh-git powershell on windows or bash or other shell on mac (i haven't tried on mac so YMMV.   Move to the directory where you want to store the repository locally.   Github wiki's have the name of your repository with a `.wiki`
 
 4.  Cloning this repository into a local directory `mynewapp.wiki`:
+
 		git clone https://github.com/toddwseattle/Cloaked-Hipster.wiki.git mynewapp.wiki
 
 5.	It will look something like this locally (on windows for powershell at least..):
