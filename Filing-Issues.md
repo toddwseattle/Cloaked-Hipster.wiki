@@ -1,5 +1,5 @@
 # Filing a bug
-Users of the repository are free to file bugs and request enhancements by opening a new one in github issues and taging it as a bug or enhancemen.   The team will assign a priority and put it in its backlog.  The team also drives iterations by scenarios and stories.   Stories are special issues with labels.   The size of the stories are estimated using t-shirt sizing.  Here is a description of the labels used.
+Users of the repository are free to file bugs and request enhancements by opening a new one in github issues and taging it as a bug or enhancement.   The team will assign a priority and put it in its backlog.  The team also drives iterations by scenarios and stories.   Stories are special issues with labels.   The size of the stories are estimated using t-shirt sizing.  Here is a description of the labels used.
 
 # Labels and their meaning in this repository
 
