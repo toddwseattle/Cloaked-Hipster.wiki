@@ -40,6 +40,6 @@ Step 2:  make sure you have cloned your wiki locally.  To do this, find the gith
 
  8) Now reference the image in the document.  For example in the sample project it is referenced in markdown this way:
  
-		\!\[Exchange Rate Application Architecture\](images/exchange-rate-arch-1.png)
+		![Exchange Rate Application Architecture](images/exchange-rate-arch-1.png)
  
 The "!" says make an image reference in markdown. The expression between the `[]`is the alternate text if the image cannot download.   The url relative to the wiki of the image is in ().  In this case, I put exchange-rate-arch-1.png in the images directory.   Put whatever the name of your image file is there instead.
