@@ -2,7 +2,7 @@ Issues let you drag and drop images in; but wikis don't.  That said; GitHub Wiki
  
 # Create a Web capable Image File
 
-1.  Create your graphic as a PNG, Image or GIF.  This can be done in powerpoint and then save the slide as a png for example; or even paint.
+1.  Create your graphic as a PNG, Image or GIF.  This can be done in powerpoint and then save the slide as a png for example; or even paint on windows.
 
 # Clone your Wiki locally
 2.  make sure you have cloned your wiki locally.  To do this, find the github address to clone from.   Open the wiki page, and copy the address in the area below on the right of the page (as of November 2014):
@@ -10,7 +10,7 @@ Issues let you drag and drop images in; but wikis don't.  That said; GitHub Wiki
 
 3.	Open a a github posh-git powershell on windows or bash or other shell on mac (i haven't tried on mac so YMMV.   Move to the directory where you want to store the repository locally.   Github wiki's have the name of your repository with a `.wiki`
 
-4.  Cloning this repository into a local directory `mynewapp.wiki`:
+4.  For example, to clone this repository into a local directory `mynewapp.wiki`:
 
 		git clone https://github.com/toddwseattle/Cloaked-Hipster.wiki.git mynewapp.wiki
 
@@ -43,4 +43,4 @@ Issues let you drag and drop images in; but wikis don't.  That said; GitHub Wiki
  
         \!\[Exchange Rate Application Architecture](images/exchange-rate-arch-1.png)
  
-The "!" says make an image reference in markdown. The expression between the `[]`is the alternate text if the image cannot download.   The url relative to the wiki of the image is in ().  
+The "!" says make an image reference in markdown. The expression between the `[]`is the alternate text if the image cannot download.   The url relative to the wiki of the image is in (). In the example I've put the images in an images directory under the root of the wiki respository. 
