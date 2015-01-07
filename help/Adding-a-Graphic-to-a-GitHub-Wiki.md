@@ -31,7 +31,7 @@ Issues let you drag and drop images in; but wikis don't.  That said; GitHub Wiki
 		-a---         11/7/2014  12:10 PM       2218 Technical-Style-Guide.md
 # Add the image to the local wiki repostory
 
-6.	Copy the image file you created of your architecture to the images directory. (or wherever you want it in your organization)
+6.	Copy the image file you created of your architecture to the images directory. (or wherever you want it in your project)
 
 7.	From the wiki directory (root of repository), add and commit the changes to the github.com website:
 		git add .
