@@ -1,7 +1,7 @@
 #The Project
 * [[Home]]
 * [[Technical Style Guide]]
-* [[Architecture]]
+* [[Architecture and Development Environment Assumptions]]
 * [[Filing Issues]]
 
 #Help
