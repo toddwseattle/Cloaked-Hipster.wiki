@@ -6,3 +6,4 @@
 
 #Help
 * [[Adding a Graphic to a GitHub Wiki]]
+* [[Setting Up Labels]]
