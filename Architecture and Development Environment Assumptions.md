@@ -4,8 +4,10 @@ In this section draw a diagram describing the pieces of the overall system.   Fo
 
 See help for inserting a diagram of the architecture.  Example: 
 ### Work-it Architecture
+![Work It Architecture](images/Architecture-Diagram-and-Scenario Slice.png)
 
 ### Work-it Slice
+![Work It Scenario Slice](images/Scenario-Slice.png)
 
 ## Description of Client / User Interface Environment
 For a mobile application, describe the environment needed, e.g. a web browser supporting html 5; or that you are building a native objective C app for the iPhone; or in the web case which browsers frameworks like jQuery or AngularJS are being targeted
