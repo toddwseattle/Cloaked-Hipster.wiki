@@ -4,7 +4,6 @@
 * [[Architecture and Development Environment Assumptions]]
 * [[Filing Issues]]
 
-#Help
-* [[Help Pages]] An overview of all help
+#[[Help Pages]]
 * [[Adding a Graphic to a GitHub Wiki]]
 * [[Setting Up Labels]]
