@@ -5,5 +5,6 @@
 * [[Filing Issues]]
 
 #Help
+* [[Help Pages]] An overview of all help
 * [[Adding a Graphic to a GitHub Wiki]]
 * [[Setting Up Labels]]
