@@ -6,7 +6,7 @@ This is the repository of information about the Cloaked-Hipster Project.  Specif
 ---------------------
 The technical style guide covers the coding convention the Cloaked-Hipster team uses in developing their software.  It covers coding conventions, team norms around github behavior, testing and release procedures, and external technical resources useful for people contibuting to the project.
 
-[Architecture](Architecture)
+[Architecture](Architecture-and-Development-Environment-Assumptions#development-environment-assumptions)
 ------------
 The Architecture Section of the wiki provides and overview of the construction of the system.
 
