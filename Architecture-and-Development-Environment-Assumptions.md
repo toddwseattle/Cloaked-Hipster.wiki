@@ -1,13 +1,6 @@
 # Development Environment Assumptions
 ## Diagram of Overall Architecture
-In this section draw a diagram describing the pieces of the overall system.   For example, if the product is a website, it would show which web server, what language the website is written in (e.g. PHP).   Whether a database is used to back the web pages (e.g. MYSQL).   If the website is accessed via a browser, indicate that on the diagram.   If the intention is to use embellished pages with JavaScript and CSS; indicate whether any frameworks are to be used; or protocols that will be used between page and server.   For mobile applications, indicate the target mobile clients.   For example, if the product is an iPhone application that connects to a website; indicate that, including the current thinking around the mechanism for communicating between the client and the server.
-
-See help for inserting a diagram of the architecture.  Example: 
-### Work-it Architecture
-![Work It Architecture](images/Architecture-Diagram-and-Scenario Slice.png)
-
-### Work-it Slice
-![Work It Scenario Slice](images/Scenario-Slice.png)
+![Work It Architecture](images/architecture.jpg)
 
 ## Description of Client / User Interface Environment
 For a mobile application, describe the environment needed, e.g. a web browser supporting html 5; or that you are building a native objective C app for the iPhone; or in the web case which browsers frameworks like jQuery or AngularJS are being targeted
