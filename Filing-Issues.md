@@ -10,3 +10,5 @@ Size-S, Size-M, Size-L, Size-XL	| For each story, it will be tagged with a “T-
 High, Medium, Low | Categories corresponding to the priority of the story or bug. 
 Enhancement | A work item that supports a story; something that can be implemented to support the story to make it better; but that isn’t a “bug”.   When the enhancement is implemented, the commit message to the server indicates the issue; and the enhancement indicates what branch has been closed. (there by default in GitHub)
 Bug |	A defect found in a particular story that needs to be fixed to mark it complete. (there by default in GitHub)
+
+What to see how they are used?  See how real students (who are no longer students!) used it [here](https://github.com/ashesi-SE/AppBenders_ChopBetta/issues?q=is%3Aissue%20state%3Aclosed): 
